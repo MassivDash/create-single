@@ -1,0 +1,61 @@
+{
+  "name": "create-single",
+  "version": "0.1.0",
+  "description": "Create a Single project: keep the source in many small files, ship one HTML file. Run: npm create single my-report",
+  "keywords": [
+    "create",
+    "scaffold",
+    "template",
+    "single-file",
+    "html",
+    "report",
+    "tailwind",
+    "vite",
+    "ai-agents"
+  ],
+  "author": "spaceout.pl",
+  "homepage": "https://github.com/MassivDash/single",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MassivDash/create-single.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MassivDash/create-single/issues"
+  },
+  "type": "module",
+  "bin": {
+    "create-single": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.4"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "dupes": "jscpd",
+    "check": "npm run typecheck && npm run lint && npm run dupes && npm run test",
+    "verify": "npm run check && npm run build && node dist/cli.js --help",
+    "prepublishOnly": "npm run verify",
+    "prepare": "simple-git-hooks || true"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npm run check",
+    "pre-push": "npm run verify"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "jscpd": "^5.4.4",
+    "simple-git-hooks": "^2.14.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
