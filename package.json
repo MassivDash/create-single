@@ -14,6 +14,7 @@
     "ai-agents"
   ],
   "author": "spaceout.pl",
+  "license": "MIT",
   "homepage": "https://github.com/MassivDash/single",
   "repository": {
     "type": "git",

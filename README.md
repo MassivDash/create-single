@@ -39,6 +39,10 @@ Requires Node 22.4 or newer (Node 24 for the generated project).
 
 Read [AGENTS.md](AGENTS.md): TDD, per-file coverage ≥ 80%, no duplication, review before every commit.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 Single by [spaceout.pl](https://spaceout.pl)
