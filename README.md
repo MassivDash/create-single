@@ -69,7 +69,7 @@ It installs the skill for Claude Code, Antigravity and Codex. More in the [skill
 
 ## Contributing
 
-Read [AGENTS.md](AGENTS.md): TDD, per-file coverage ≥ 80%, no duplication, review before every commit.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The rules are in [AGENTS.md](AGENTS.md): TDD, per-file coverage ≥ 80%, no duplication, review before every commit. CI runs every check and creates real projects from each template on Linux, macOS and Windows.
 
 ## License
 
