@@ -31,6 +31,20 @@ describe('prepareProject', () => {
     expect(out.map((e) => e.path)).toEqual(['index.html']);
   });
 
+  it("drops the template's own GitHub workflows, PR template and contributor guide", () => {
+    const out = prepareProject(
+      [
+        file('single-main/.github/workflows/ci.yml'),
+        file('single-main/.github/pull_request_template.md'),
+        dir('single-main/.github/'),
+        file('single-main/CONTRIBUTING.md'),
+        file('single-main/src/github.ts'),
+      ],
+      'my-report',
+    );
+    expect(out.map((e) => e.path)).toEqual(['src/github.ts']);
+  });
+
   it('renames the package and resets its version', () => {
     const [entry] = prepareProject([file('single-main/package.json', pkg)], 'my-report');
     expect(JSON.parse(new TextDecoder().decode(entry?.data))).toEqual({

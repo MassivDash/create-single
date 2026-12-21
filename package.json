@@ -1,6 +1,6 @@
 {
   "name": "create-single",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Create a Single project: keep the source in many small files, ship one HTML file. Run: npm create single my-report",
   "keywords": [
     "create",
